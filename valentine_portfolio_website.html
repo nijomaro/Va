@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentine Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #ff5f8d, #ff85a1, #ffd1dc);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* Floating hearts background */
+    body::before {
+      content: '❤ ❤ ❤ ❤ ❤ ❤ ❤ ❤ ❤ ❤';
+      position: fixed;
+      inset: 0;
+      font-size: 2rem;
+      opacity: 0.05;
+      animation: floatHearts 30s linear infinite;
+      pointer-events: none;
+    }
+
+    @keyframes floatHearts {
+      from { transform: translateY(0); }
+      to { transform: translateY(-100%); }
+    }
+
+    header {
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      animation: fadeDown 1.2s ease;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin-top: 0.8rem;
+      font-size: 1.1rem;
+      opacity: 0.95;
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+
+    /* Profile section */
+    .profile {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+      margin-bottom: 4rem;
+    }
+
+    .profile img {
+      width: 100%;
+      max-width: 350px;
+      border-radius: 30px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    .profile h2 {
+      font-size: 2.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .profile p {
+      line-height: 1.7;
+      opacity: 0.95;
+    }
+
+    /* Carousel */
+    .carousel {
+      position: relative;
+      overflow: hidden;
+      border-radius: 25px;
+      margin-bottom: 4rem;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+    }
+
+    .slides {
+      display: flex;
+      transition: transform 0.8s cubic-bezier(.77,0,.18,1);
+    }
+
+    .slide {
+      min-width: 100%;
+      padding: 4rem 2rem;
+      background: linear-gradient(135deg, #ff7aa2, #ff4f81);
+      text-align: center;
+    }
+
+    .slide h3 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .slide p {
+      max-width: 700px;
+      margin: auto;
+      opacity: 0.95;
+    }
+
+    .carousel-buttons {
+      position: absolute;
+      bottom: 15px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 10px;
+    }
+
+    .dot {
+      width: 12px;
+      height: 12px;
+      background: rgba(255,255,255,0.5);
+      border-radius: 50%;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .dot.active {
+      background: #fff;
+      transform: scale(1.3);
+    }
+
+    /* Projects */
+    .projects {
+      text-align: center;
+    }
+
+    .projects h2 {
+      font-size: 2.3rem;
+      margin-bottom: 2rem;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.8rem;
+    }
+
+    .project-card {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 22px;
+      padding: 2rem 1.5rem;
+      transition: 0.4s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-12px) scale(1.02);
+      background: rgba(255,255,255,0.25);
+    }
+
+    .project-card h3 {
+      margin-bottom: 0.8rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      opacity: 0.85;
+    }
+
+    @media (max-width: 768px) {
+      .profile {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>❤Happy Valentines❤</h1>
+  <p>Crafted with love, creativity, and a touch of magic ❤</p>
+</header>
+
+<div class="container">
+
+  <!-- Profile -->
+  <section class="profile">
+    <img src="LOVERGIRL.png" alt="Profile Image">
+    <div>
+      <h2>Hello, Fiona Mari</h2>
+      <p>
+        I’m your Valentine, today and always.
+Out of everyone in this world, my heart chose you without hesitation.
+You make my days brighter and my smiles more real.
+Being with you feels like home, comfort, and happiness all at once.
+I’m grateful for you—not just on Valentine’s Day, but every single day. 💖
+      </p>
+    </div>
+  </section>
+
+  <!-- Carousel -->
+  <section class="carousel">
+    <div class="slides" id="slides">
+      <div class="slide">
+        <h3>Design with Love</h3>
+        <p>Elegant UI/UX designs inspired by emotion, aesthetics, and human connection.</p>
+      </div>
+      <div class="slide">
+        <h3>Creative Development</h3>
+        <p>Modern, responsive websites crafted with smooth animations and delightful interactions.</p>
+      </div>
+      <div class="slide">
+        <h3>Passion Projects</h3>
+        <p>Every project is built with care, dedication, and a sprinkle of Valentine charm.</p>
+      </div>
+    </div>
+
+    <div class="carousel-buttons" id="dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects">
+    <h2>Featured Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Love-Themed Website</h3>
+        <p>A vibrant Valentine landing page with animations and smooth transitions.</p>
+      </div>
+      <div class="project-card">
+        <h3>Creative Portfolio</h3>
+        <p>A personal portfolio blending storytelling with modern web design.</p>
+      </div>
+      <div class="project-card">
+        <h3>Interactive UI</h3>
+        <p>Playful, animated interfaces focused on user delight.</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>Made with ❤ — © 2026</p>
+</footer>
+
+<script>
+  const slides = document.getElementById('slides');
+  const dots = document.querySelectorAll('.dot');
+  let index = 0;
+
+  function showSlide(i) {
+    index = i;
+    slides.style.transform = `translateX(-${i * 100}%)`;
+    dots.forEach(dot => dot.classList.remove('active'));
+    dots[i].classList.add('active');
+  }
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener('click', () => showSlide(i));
+  });
+
+  setInterval(() => {
+    index = (index + 1) % dots.length;
+    showSlide(index);
+  }, 5000);
+</script>
+
+</body>
+</html>
